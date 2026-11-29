@@ -1,4 +1,6 @@
 # Panera: Pan-genera metabolic reconstruction
+
+[![Project page](https://img.shields.io/badge/Project_page-ramanlab.github.io-ee2128)](https://ramanlab.github.io/software/panera/) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 MATLAB algorithm to reconstruct pan-genus metabolic model (PGMM) from the existing genome-scale metabolic models (GSMMs).
 
 ## Motivation
@@ -12,6 +14,11 @@ Our method allows the user to tailor the model using probabilities to their requ
 - **Users exploring the metabolic potential of a genus:** The method enables the optimisation of species configuration within the genus model for the desired metabolic output. In addition, this approach facilitates the exploration of functional landscape of the whole genus. The adaptability of PGMM allows the users to investigate the extreme species combinations and their functionalities. Monitoring the resulting variation in metabolite production under this synthetic species combination could provide deeper understanding of the genus metabolic capabilities and potentially reveal the hidden metabolic niches in the genus.  
 
 In case the user does not have any established information and is required to represent the genus, employing equal probabilities for all the species within a genus can be a valid option.
+
+## Learn more
+
+- **Project page:** [ramanlab.github.io/software/panera](https://ramanlab.github.io/software/panera/): an overview, how others have used it, and related publications
+- **Lab:** [Computational Systems Biology Lab, IIT Madras](https://ramanlab.github.io/)
 
 ## Scripts
  - **Scripts required for building PGMMs**
@@ -63,4 +70,6 @@ $v_{bio}^{i}$ is the biomass flux of the $i^{th}$ species and $s_{i}$ is the coe
 PGMM can be customised for a user-defined species composition using two key variables: (i) ‘species probability vector’, a vector of length n, a user-defined vector to reflect the estimated abundances of species in a community; and (ii) ‘rxn-species matrix’, a predefined matrix that encodes the reaction presence within a species. The product of these two variables determines whether the reaction is active in the model. A non-zero product indicates that the corresponding reaction is present in at least one species with a non-zero abundance, allowing it to be active within the model. Furthermore, the species probability vector plays a crucial role in incorporating compositional constraints into the biomass formulation. This formulation, in turn, influences the flux of internal and exchange reactions within the model.  
 </details>
 
+## License
 
+Released under the [MIT License](LICENSE).

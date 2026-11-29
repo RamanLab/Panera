@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "Panera"
+type: software
+abstract: "Build flexible, species-aware genus-level metabolic models, so that microbial communities profiled by 16S rRNA sequencing can be modelled even when species are not resolved."
+authors:
+  - given-names: "Indumathi"
+    family-names: "Palanikumar"
+  - given-names: "Himanshu"
+    family-names: "Sinha"
+  - given-names: "Karthik"
+    family-names: "Raman"
+repository-code: "https://github.com/RamanLab/Panera"
+url: "https://ramanlab.github.io/software/panera/"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Panera: A novel framework for surmounting uncertainty in microbial community modelling using Pan-genera metabolic models"
+  authors:
+    - given-names: "Indumathi"
+      family-names: "Palanikumar"
+    - given-names: "Himanshu"
+      family-names: "Sinha"
+    - given-names: "Karthik"
+      family-names: "Raman"
+  journal: "iScience"
+  year: 2024
+  volume: "27"
+  start: "110358"
+  doi: "10.1016/j.isci.2024.110358"
+
